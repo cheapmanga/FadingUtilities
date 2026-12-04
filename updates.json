@@ -1,7 +1,72 @@
 {
- "generated": "2026-12-03T10:18:54.614786+00:00",
+ "generated": "2026-12-04T10:49:04.671633+00:00",
  "appid": "2467880",
  "events": [
+  {
+   "id": "change:41825158",
+   "type": "depot",
+   "types": [
+    "depot"
+   ],
+   "changeid": "41825158",
+   "title": "Changed osarch, oslist",
+   "url": "https://steamdb.info/app/2467880/history/?changeid=41825158",
+   "source": "pics",
+   "date": "2026-12-04T10:49:04.671633+00:00",
+   "changes": [
+    {
+     "op": "none",
+     "seg": [
+      {
+       "t": "text",
+       "v": "Changed "
+      },
+      {
+       "t": "field",
+       "v": "depots > 2467882 > config"
+      }
+     ],
+     "children": [
+      {
+       "op": "removed",
+       "seg": [
+        {
+         "t": "text",
+         "v": "Removed "
+        },
+        {
+         "t": "field",
+         "v": "osarch:"
+        },
+        {
+         "t": "del",
+         "v": "64"
+        }
+       ],
+       "children": []
+      },
+      {
+       "op": "removed",
+       "seg": [
+        {
+         "t": "text",
+         "v": "Removed "
+        },
+        {
+         "t": "field",
+         "v": "oslist:"
+        },
+        {
+         "t": "del",
+         "v": "windows"
+        }
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "change:41780823",
    "type": "build",
