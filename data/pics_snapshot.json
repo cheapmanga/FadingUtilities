@@ -1,8 +1,8 @@
 {
- "_change_number": 41825158,
+ "_change_number": 41826319,
  "_missing_token": false,
- "_sha": "1cf687dbddf5a43f5286b5cb9662705e453c7497",
- "_size": 9309,
+ "_sha": "ac2cd3e54a9839b546c6f334a4b2f03a92feaee9",
+ "_size": 9308,
  "appid": "2467880",
  "common": {
   "associations": {
@@ -328,17 +328,17 @@
    },
    "manifests": {
     "public": {
-     "download": "4928284288",
-     "gid": "3351107248013324498",
-     "size": "5220231578"
+     "download": "4950896352",
+     "gid": "439012594790841924",
+     "size": "5242725693"
     }
    }
   },
   "branches": {
    "public": {
-    "buildid": "24533807",
-    "timebuildupdated": "1785766698",
-    "timeupdated": "1785836588"
+    "buildid": "27141705",
+    "timebuildupdated": "1796382766",
+    "timeupdated": "1796383163"
    }
   },
   "hasdepotsindlc": "1",
